@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Object Inspector Pro</title>
+
+<link rel="stylesheet" href="style.css">
+
+
+<script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs"></script>
+<script src="https://cdn.jsdelivr.net/npm/@tensorflow-models/coco-ssd"></script>
+</head>
+
+<body>
+
+<h1>🤖 AI Object Inspector PRO</h1>
+<div id="status" class="status">Loading AI Model...</div>
+
+<div class="dashboard">
+
+  <div class="controls">
+      <input type="file" id="upload" accept="image/*">
+      
+      <div class="slider-box">
+          Confidence: <span id="confValue">50</span>%
+          <input type="range" id="slider" min="0" max="100" value="50">
+      </div>
+
+      <button id="downloadBtn">Download</button>
+  </div>
+
+  <canvas id="canvas"></canvas>
+
+  <div class="inventory" id="inventory"></div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
